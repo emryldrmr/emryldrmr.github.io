@@ -23,7 +23,7 @@
 <body>
 <main>
 <h1>Zikirmatik Gizlilik Politikası</h1>
-<p class="meta">Yürürlük tarihi: 25 Kasım 2026</p>
+<p class="meta">Yürürlük tarihi: 5 Aralık 2026</p>
 
 <h2 id="kapsam">Kapsam</h2>
 <p>Bu politika, Google Play'de yayımlanan <strong>Zikirmatik</strong> Android uygulaması
@@ -49,8 +49,15 @@ gibi bu hizmet, bağlanan cihazın IP adresini görebilir; bu konuda AlQuran Clo
 <ul>
   <li><strong>İnternet</strong> (<code>INTERNET</code>): Kur'an metnini indirmek için.</li>
   <li><strong>Titreşim</strong> (<code>VIBRATE</code>): sayarken ve tur tamamlanınca titreşim geri bildirimi için.</li>
-  <li><strong>Bildirim</strong> (<code>POST_NOTIFICATIONS</code>): yarım kalan zikir bildirimi için. Bildirim
-    telefonunuzda oluşturulur, bir sunucudan gelmez; ayarı açtığınızda izin sorulur.</li>
+  <li><strong>Bildirim</strong> (<code>POST_NOTIFICATIONS</code>): yarım kalan zikir bildirimi ve Cuma Esması
+    için. Bildirimler telefonunuzda oluşturulur, bir sunucudan gelmez; ilgili ayarı açtığınızda izin sorulur.</li>
+  <li><strong>Yeniden başlatma sonrası</strong> (<code>RECEIVE_BOOT_COMPLETED</code>): telefon yeniden
+    başlatıldığında ya da uygulama güncellendiğinde, açtığınız zamanlanmış bildirimlerin (Cuma Esması) gelmeye
+    devam etmesi için. Bu izin kullanıcıya sorulmaz, internet kullanmaz ve hiçbir veri göndermez.</li>
+  <li><strong>Alarmlar ve hatırlatıcılar</strong> (<code>SCHEDULE_EXACT_ALARM</code>): Cuma Esması bildiriminin
+    sabah zamanında gelmesi için. Bu izin isteğe bağlıdır; Cuma Esması'nı açtığınızda sorulur, siz verirsiniz ve
+    telefonun ayarlarından geri alabilirsiniz. Vermezseniz bildirim gecikebilir. Bu izin internet kullanmaz ve hiçbir
+    veri göndermez.</li>
 </ul>
 
 <h2 id="yedekleme">Yedekleme</h2>
